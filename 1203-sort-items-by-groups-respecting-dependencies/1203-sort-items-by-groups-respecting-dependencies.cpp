@@ -3,9 +3,7 @@ public:
     vector<int> sortItems(int n, int m, vector<int>& group, vector<vector<int>>& beforeItems) {
         int d = m;
         for (int i = 0; i < n; i++) {
-            if (group[i] == -1) {
-                group[i] = d++;
-            }
+            if (group[i] == -1) group[i] = d++;
         }
         m = d;
         vector<int> indeg_groups(m + 1);
@@ -52,13 +50,11 @@ public:
                 q_elements.pop();
                 ans.push_back(e1);
                 for (auto e2 : adj_elements[e1]) {
-                    indeg_elements[e2]--;
-                    if (indeg_elements[e2] == 0) q_elements.push(e2);
+                    if (--indeg_elements[e2] == 0) q_elements.push(e2);
                 }
             }
             for (auto v : adj_groups[u]) {
-                indeg_groups[v]--;
-                if (indeg_groups[v] == 0) q.push(v);
+                if (--indeg_groups[v] == 0) q.push(v);
             }
         }
         if (ans.size() != n) return {};
