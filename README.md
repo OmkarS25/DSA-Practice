@@ -320,6 +320,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [1970-last-day-where-you-can-still-cross](https://github.com/OmkarS25/DSA-Practice/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2035-count-sub-islands](https://github.com/OmkarS25/DSA-Practice/tree/master/2035-count-sub-islands) |
 | [2092-find-all-people-with-secret](https://github.com/OmkarS25/DSA-Practice/tree/master/2092-find-all-people-with-secret) |
+| [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2201-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/OmkarS25/DSA-Practice/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/OmkarS25/DSA-Practice/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
@@ -800,6 +801,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [2079-delete-duplicate-folders-in-system](https://github.com/OmkarS25/DSA-Practice/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2089-maximum-matrix-sum](https://github.com/OmkarS25/DSA-Practice/tree/master/2089-maximum-matrix-sum) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/OmkarS25/DSA-Practice/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2107-find-unique-binary-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/OmkarS25/DSA-Practice/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/OmkarS25/DSA-Practice/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -2826,6 +2828,7 @@ This repository contains solutions to various data structures and algorithms pra
 ## Eulerian Circuit
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2201-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 ## Monotonic Queue
 |  |
@@ -2889,6 +2892,7 @@ This repository contains solutions to various data structures and algorithms pra
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/OmkarS25/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/OmkarS25/DSA-Practice/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/OmkarS25/DSA-Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/OmkarS25/DSA-Practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/OmkarS25/DSA-Practice/tree/master/2977-minimum-cost-to-convert-string-ii) |
@@ -2943,4 +2947,12 @@ This repository contains solutions to various data structures and algorithms pra
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/OmkarS25/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
