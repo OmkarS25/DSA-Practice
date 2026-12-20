@@ -807,6 +807,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [2089-maximum-matrix-sum](https://github.com/OmkarS25/DSA-Practice/tree/master/2089-maximum-matrix-sum) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/OmkarS25/DSA-Practice/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/OmkarS25/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2107-find-unique-binary-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/OmkarS25/DSA-Practice/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/OmkarS25/DSA-Practice/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -2224,6 +2225,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [1818-maximum-score-from-removing-substrings](https://github.com/OmkarS25/DSA-Practice/tree/master/1818-maximum-score-from-removing-substrings) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/OmkarS25/DSA-Practice/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/OmkarS25/DSA-Practice/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2104-sum-of-subarray-ranges](https://github.com/OmkarS25/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/OmkarS25/DSA-Practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2211-count-collisions-on-a-road](https://github.com/OmkarS25/DSA-Practice/tree/master/2211-count-collisions-on-a-road) |
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/OmkarS25/DSA-Practice/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
@@ -2809,6 +2811,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [1628-count-submatrices-with-all-ones](https://github.com/OmkarS25/DSA-Practice/tree/master/1628-count-submatrices-with-all-ones) |
 | [1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/OmkarS25/DSA-Practice/tree/master/1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1679-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/OmkarS25/DSA-Practice/tree/master/1679-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [2104-sum-of-subarray-ranges](https://github.com/OmkarS25/DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3001-apply-operations-to-maximize-score](https://github.com/OmkarS25/DSA-Practice/tree/master/3001-apply-operations-to-maximize-score) |
 | [3181-find-building-where-alice-and-bob-can-meet](https://github.com/OmkarS25/DSA-Practice/tree/master/3181-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/OmkarS25/DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
