@@ -1165,6 +1165,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [2215-finding-3-digit-even-numbers](https://github.com/OmkarS25/DSA-Practice/tree/master/2215-finding-3-digit-even-numbers) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/OmkarS25/DSA-Practice/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/OmkarS25/DSA-Practice/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [2262-total-appeal-of-a-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/OmkarS25/DSA-Practice/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2300-construct-string-with-repeat-limit](https://github.com/OmkarS25/DSA-Practice/tree/master/2300-construct-string-with-repeat-limit) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/OmkarS25/DSA-Practice/tree/master/2306-create-binary-tree-from-descriptions) |
@@ -2118,6 +2119,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/OmkarS25/DSA-Practice/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/OmkarS25/DSA-Practice/tree/master/2260-divide-a-string-into-groups-of-size-k) |
+| [2262-total-appeal-of-a-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/OmkarS25/DSA-Practice/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2300-construct-string-with-repeat-limit](https://github.com/OmkarS25/DSA-Practice/tree/master/2300-construct-string-with-repeat-limit) |
 | [2346-largest-3-same-digit-number-in-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2346-largest-3-same-digit-number-in-string) |
@@ -2504,6 +2506,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/OmkarS25/DSA-Practice/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2164-two-best-non-overlapping-events](https://github.com/OmkarS25/DSA-Practice/tree/master/2164-two-best-non-overlapping-events) |
 | [2262-solving-questions-with-brainpower](https://github.com/OmkarS25/DSA-Practice/tree/master/2262-solving-questions-with-brainpower) |
+| [2262-total-appeal-of-a-string](https://github.com/OmkarS25/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/OmkarS25/DSA-Practice/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/OmkarS25/DSA-Practice/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2408-number-of-people-aware-of-a-secret](https://github.com/OmkarS25/DSA-Practice/tree/master/2408-number-of-people-aware-of-a-secret) |
