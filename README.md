@@ -1072,6 +1072,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3827-implement-router](https://github.com/OmkarS25/DSA-Practice/tree/master/3827-implement-router) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/OmkarS25/DSA-Practice/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 | [3838-weighted-word-mapping](https://github.com/OmkarS25/DSA-Practice/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/OmkarS25/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/OmkarS25/DSA-Practice/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3863-power-grid-maintenance](https://github.com/OmkarS25/DSA-Practice/tree/master/3863-power-grid-maintenance) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -1255,6 +1256,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3797-design-spreadsheet](https://github.com/OmkarS25/DSA-Practice/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/OmkarS25/DSA-Practice/tree/master/3827-implement-router) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/OmkarS25/DSA-Practice/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
+| [3842-toggle-light-bulbs](https://github.com/OmkarS25/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3863-power-grid-maintenance](https://github.com/OmkarS25/DSA-Practice/tree/master/3863-power-grid-maintenance) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/OmkarS25/DSA-Practice/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3934-smallest-unique-subarray](https://github.com/OmkarS25/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
@@ -1489,6 +1491,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3647-zero-array-transformation-iii](https://github.com/OmkarS25/DSA-Practice/tree/master/3647-zero-array-transformation-iii) |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/OmkarS25/DSA-Practice/tree/master/3661-maximum-walls-destroyed-by-robots) |
 | [3748-sort-matrix-by-diagonals](https://github.com/OmkarS25/DSA-Practice/tree/master/3748-sort-matrix-by-diagonals) |
+| [3842-toggle-light-bulbs](https://github.com/OmkarS25/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/OmkarS25/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
@@ -1969,6 +1972,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3790-fruits-into-baskets-ii](https://github.com/OmkarS25/DSA-Practice/tree/master/3790-fruits-into-baskets-ii) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/OmkarS25/DSA-Practice/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3838-weighted-word-mapping](https://github.com/OmkarS25/DSA-Practice/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/OmkarS25/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Recursion
 |  |
