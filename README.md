@@ -1795,6 +1795,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3870-count-commas-in-range](https://github.com/OmkarS25/DSA-Practice/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/OmkarS25/DSA-Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/OmkarS25/DSA-Practice/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/OmkarS25/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -1974,6 +1975,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3838-weighted-word-mapping](https://github.com/OmkarS25/DSA-Practice/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/OmkarS25/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/OmkarS25/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/OmkarS25/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -2206,6 +2208,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3797-design-spreadsheet](https://github.com/OmkarS25/DSA-Practice/tree/master/3797-design-spreadsheet) |
 | [3838-weighted-word-mapping](https://github.com/OmkarS25/DSA-Practice/tree/master/3838-weighted-word-mapping) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/OmkarS25/DSA-Practice/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/OmkarS25/DSA-Practice/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/OmkarS25/DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Stack
 |  |
