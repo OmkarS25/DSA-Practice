@@ -1082,6 +1082,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3903-smallest-stable-index-i](https://github.com/OmkarS25/DSA-Practice/tree/master/3903-smallest-stable-index-i) |
 | [3934-smallest-unique-subarray](https://github.com/OmkarS25/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/OmkarS25/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/OmkarS25/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -2676,6 +2677,7 @@ This repository contains solutions to various data structures and algorithms pra
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/OmkarS25/DSA-Practice/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/OmkarS25/DSA-Practice/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3903-smallest-stable-index-i](https://github.com/OmkarS25/DSA-Practice/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/OmkarS25/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Game Theory
 |  |
 | ------- |
